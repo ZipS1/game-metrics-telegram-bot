@@ -6,14 +6,15 @@
         - [Prereqisites](#prerequisites)
         - [Step-by-step guide](#step-by-step-guide)
     - [Deploy](#deploy)
+4. [Contacts](#contacts)
 
 # About
 
-This is a telegram bot built to simplify game nights routine. Its MVP functional will include:
+@gm_risingsun_bot is a telegram bot built to simplify game nights routine. Its MVP functional will include:
 - Detecting who is required to perform tasks after game automatically by scanning messages in group chat
 - Sending reminders about tasks after game to anyone who is required to do so
 
-Detailed documentation you can get by contacting project author [(TG: @zips17)](https://t.me/zips17)
+Detailed documentation you can get by contacting the project author [(TG: @zips17)](https://t.me/zips17)
 
 # Technologies
 - Python 3.10+
@@ -31,3 +32,7 @@ Detailed documentation you can get by contacting project author [(TG: @zips17)](
 ### Step-by-step guide
 
 ## Deploy
+
+# Contacts
+1. [Sergei Tsvetkov](https://t.me/zips17)
+2. [Dmitriy Afanasyev](https://t.me/DAAfanasew)
