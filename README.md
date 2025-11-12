@@ -14,7 +14,7 @@
 - Detecting who is required to perform tasks after game automatically by scanning messages in group chat
 - Sending reminders about tasks after game to anyone who is required to do so
 
-Detailed documentation you can get by contacting the project author [(TG: @zips17)](https://t.me/zips17)
+Detailed documentation you can get [here](https://gitlab.com/game-metrics/telegram-bot/-/wikis/home)
 
 # Technologies
 - Python 3.10+
