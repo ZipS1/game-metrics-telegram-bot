@@ -10,7 +10,7 @@
 
 # About
 
-@gm_risingsun_bot is a telegram bot built to simplify game nights routine. Its MVP functional will include:
+[@gm_risingsun_bot](https://t.me/gm_risingsun_bot) is a telegram bot built to simplify game nights routine. Its MVP functional will include:
 - Detecting who is required to perform tasks after game automatically by scanning messages in group chat
 - Sending reminders about tasks after game to anyone who is required to do so
 
