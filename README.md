@@ -17,8 +17,7 @@
 Detailed documentation you can get [here](https://gitlab.com/game-metrics/telegram-bot/-/wikis/home)
 
 # Technologies
-- Python 3.10+
-    - python-telegram-bot
+- Python
 - Sqlite
 - Docker
 - GitLab CI
