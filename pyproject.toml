@@ -40,6 +40,7 @@ select = [
     "I",      # isort
     "UP",     # pyupgrade
     "B",      # flake8-bugbear
+    "ANN",
 ]
 
 exclude = [
