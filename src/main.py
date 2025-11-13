@@ -29,9 +29,10 @@ def load_environment() -> None:
     print("Loaded environment variables from .env file (local development)")
 
 
-async def hello_world(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
-    """Send 'hello world' response to any message."""
-    await update.message.reply_text("hello world")
+async def get_chat_id(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
+    """Print the chat ID (temporary for getting the ID)."""
+    print(f"Chat ID: {update.message.chat_id}")
+    await update.message.reply_text(f"Your chat ID is: {update.message.chat_id}")
 
 
 def main() -> None:
@@ -39,7 +40,7 @@ def main() -> None:
 
     application = Application.builder().token(os.getenv("BOT_API_KEY")).build()
     application.add_handler(
-        MessageHandler(filters.TEXT & ~filters.COMMAND, hello_world)
+        MessageHandler(filters.TEXT & ~filters.COMMAND, get_chat_id)
     )
     application.run_polling(allowed_updates=Update.ALL_TYPES)
 
