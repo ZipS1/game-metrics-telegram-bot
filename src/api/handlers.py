@@ -4,7 +4,7 @@ import os
 from telegram import Update
 from telegram.ext import ContextTypes
 
-from src.core.message_parsing import try_parse_message
+from core.results_parsing import try_parse_message
 
 logger = logging.getLogger(__name__)
 
