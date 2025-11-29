@@ -161,7 +161,6 @@ api_keys.json
 *.db
 *.sqlite
 *.sqlite3
-database/
 data/
 
 # Bot log files
