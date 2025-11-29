@@ -1,9 +1,9 @@
 from src.api.setup import setup_application
-from src.config.environment import load_environment
+from src.config.environment import setup_environment
 
 
 def main() -> None:
-    load_environment()
+    setup_environment()
     application = setup_application()
     application.run_polling()
 
