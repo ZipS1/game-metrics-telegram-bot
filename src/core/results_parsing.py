@@ -43,7 +43,7 @@ async def try_parse_message(
 
     # Determine points divider
     points_divider = DEFAULT_POINTS_DIVIDER
-    divider_pattern = r"1\s*рубль\s*=\s*(\d+)\s*очков"
+    divider_pattern = r"1\s*рубль\s*=\s*(\d+)\s*очк(о|а|и|ов|у|ам)\b"
     for line in lines:
         match = re.search(divider_pattern, line)
         if match:
