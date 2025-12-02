@@ -1,3 +1,4 @@
+import json
 import logging
 import os
 
@@ -21,7 +22,9 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         )
         return
 
-    parse_result, msg1, msg2, msg3 = await try_parse_message(update.message.text)
+    parse_result, game_name, game_date, results = await try_parse_message(
+        update.message.text
+    )
     if parse_result == ParseResult.NOT_A_RESULTS_MESSAGE:
         logger.debug(
             "There was a message in results chat, but it is not something that should be parsed"  # noqa: E501
@@ -30,9 +33,11 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
         await update.message.reply_text(
             "Простите, но я не понял что тут написано. Позовите кого-нибудь разобраться, что-то пошло не так :("  # noqa: E501
         )
-        logger.info("Message parse error reply was sent to results chat")
+        logger.error("Message notifiying about the parsing error was sent to the chat")
     elif parse_result == ParseResult.PARSED_SUCCESSFULLY:
-        await update.message.reply_text(msg1)
-        await update.message.reply_text(msg2)
-        await update.message.reply_text(msg3, parse_mode="Markdown")
+        await update.message.reply_text(f"✅ Parsed game name: {game_name}")
+        await update.message.reply_text(f"✅ Parsed game date: {game_date}")
+        await update.message.reply_text(
+            json.dumps(results, indent=2, ensure_ascii=False), parse_mode="Markdown"
+        )
         logger.info("Message parsed successfully and results sent")

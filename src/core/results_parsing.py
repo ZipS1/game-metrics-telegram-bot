@@ -69,11 +69,5 @@ async def try_parse_message(
 
             results[from_player][to_player] = round(rubles, 2)
 
-    # Send results
-    import json
-
-    msg1 = f"✅ Parsed game name: {game_name}"
-    msg2 = f"✅ Parsed game date: {game_date}"
-    msg3 = json.dumps(results, indent=2, ensure_ascii=False)
     logger.info(f"Successfully parsed message. Game: {game_name}, Date: {game_date}")
-    return ParseResult.PARSED_SUCCESSFULLY, msg1, msg2, msg3
+    return ParseResult.PARSED_SUCCESSFULLY, game_name, game_date, results
