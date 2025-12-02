@@ -1,4 +1,4 @@
-.PHONY: check-lint lint run
+.PHONY: check-lint lint test run
 
 check-lint:
 	poetry run ruff check
@@ -8,6 +8,9 @@ check-lint:
 lint:
 	poetry run pyprojectsort
 	poetry check
+
+test:
+	poetry run pytest
 
 run:
 	poetry run python main.py

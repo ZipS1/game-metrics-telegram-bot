@@ -29,6 +29,32 @@ readme = "README.md"
 requires-python = ">=3.13"
 version = "0.1.0"
 
+[tool.coverage.html]
+directory = "htmlcov"
+
+[tool.coverage.report]
+exclude_lines = [
+    "@abstract",
+    "def __repr__",
+    "if TYPE_CHECKING:",
+    "if __name__ == .__main__.:",
+    "pragma: no cover",
+    "raise AssertionError",
+    "raise NotImplementedError",
+]
+precision = 2
+show_missing = true
+skip_covered = false
+
+[tool.coverage.run]
+omit = [
+    "*/__pycache__/*",
+    "*/tests/*",
+]
+source = [
+    "src",
+]
+
 [tool.poetry]
 package-mode = false
 packages = [
@@ -37,6 +63,44 @@ packages = [
 
 [tool.poetry.requires-plugins]
 poetry-plugin-export = ">=1.8"
+
+[tool.pytest.ini_options]
+pythonpath = [
+    ".",
+]
+addopts = [
+    "--cov-report=html",
+    "--cov-report=term-missing:skip-covered",
+    "--cov-report=xml",
+    "--cov=src",
+    "--strict-markers",
+    "--tb=short",
+    "-v",
+]
+asyncio_mode = "auto"
+filterwarnings = [
+    "error",
+    "ignore:.*unmaintained.*:UserWarning",
+    "ignore::DeprecationWarning",
+    "ignore::PendingDeprecationWarning",
+]
+minversion = "7.0"
+python_classes = [
+    "Test*",
+]
+python_files = [
+    "test_*.py",
+]
+python_functions = [
+    "test_*",
+]
+testpaths = [
+    "tests",
+]
+xfail_strict = true
+markers = [
+    "unit: Unit tests",
+]
 
 [tool.ruff]
 line-length = 88
