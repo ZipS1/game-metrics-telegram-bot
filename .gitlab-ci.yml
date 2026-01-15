@@ -36,7 +36,7 @@ test:
   stage: test
   script:
     - make test
-  coverage: '/TOTAL.*\s+(\d+\%)/'
+  coverage: /TOTAL.*\s+(\d+(?:\.\d+)?\%)/
   artifacts:
     reports:
       coverage_report:
