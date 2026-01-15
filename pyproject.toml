@@ -65,9 +65,6 @@ packages = [
 poetry-plugin-export = ">=1.8"
 
 [tool.pytest.ini_options]
-pythonpath = [
-    ".",
-]
 addopts = [
     "--cov-report=html",
     "--cov-report=term-missing:skip-covered",
@@ -84,6 +81,9 @@ filterwarnings = [
     "ignore::DeprecationWarning",
     "ignore::PendingDeprecationWarning",
 ]
+markers = [
+    "unit: Unit tests",
+]
 minversion = "7.0"
 python_classes = [
     "Test*",
@@ -94,13 +94,13 @@ python_files = [
 python_functions = [
     "test_*",
 ]
+pythonpath = [
+    ".",
+]
 testpaths = [
     "tests",
 ]
 xfail_strict = true
-markers = [
-    "unit: Unit tests",
-]
 
 [tool.ruff]
 line-length = 88
