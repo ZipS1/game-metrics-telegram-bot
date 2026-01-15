@@ -193,25 +193,6 @@ test.py
 debug.py
 setup.cfg
 
-# CI/CD
-.github/workflows/
-.gitlab-ci.yml
-.travis.yml
-.circleci/
-azure-pipelines.yml
-
-# Docker (if using containerization)
-docker-compose.override.yml
-.dockerignore
-
-# Node dependencies (if using npm for frontend)
-node_modules/
-npm-debug.log
-yarn-error.log
-
-# Package files
-requirements-dev.txt
-
 # Misc
 .cache/
 .pytest_cache/
